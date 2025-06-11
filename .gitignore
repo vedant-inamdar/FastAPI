@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# Environment variables
+.env.*
+!.env.example  # Keep an example env file if you want
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Static uploads (user-generated content)
+uploads/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Database and SQLite files
+*.db
+*.sqlite3
+
+# MyPy and other analysis tools
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# FastAPI-specific (optional)
+instance/
+
+# Docker / Compose
+*.pid
+docker-compose.override.yml
+
+.env
