@@ -45,3 +45,14 @@ async def update_todo(
 @router.delete("/todos/{todo_id}")
 async def delete_todo(db: db_dependency, todo_id: int = Path(gt=0)):
     TodoService.delete_todo(db, todo_id)
+
+@router.options("/todos")
+async def options_todos():
+    return {
+        "methods": ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"]
+    }
+
+@router.head("/todos")
+async def head_todos():
+    return
+
