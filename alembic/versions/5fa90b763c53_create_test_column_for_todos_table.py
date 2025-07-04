@@ -20,7 +20,9 @@ depends_on: Union[str, Sequence[str], None] = None
 
 def upgrade() -> None:
     """Upgrade schema."""
-    op.add_column('todos', sa.Column('test', sa.String(), nullable=True))
+    # op.add_column('todos', sa.Column('test', sa.String(), nullable=True)) - Postgres
+    #MySQL
+    op.add_column('todos', sa.Column('test', sa.String(255), nullable=True))
     pass
 
 

@@ -6,3 +6,4 @@ pymysql
 alembic
 pydantic
 starlette
+python-dotenv
