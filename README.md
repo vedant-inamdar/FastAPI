@@ -33,7 +33,7 @@ deactivate
 
 ### 📦 2. Install Dependencies
 
-# Install all required packages
+#### Install all required packages
 
 ```bash
 pip install -r requirements.txt
