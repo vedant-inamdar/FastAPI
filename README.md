@@ -21,13 +21,14 @@ This is a simple Todo API built using **FastAPI**, **SQLAlchemy**, and **Alembic
 ### 🔧 1. Create and Activate Virtual Environment
 
 ```bash
-# Create virtual environment
 python -m venv venv
+```
 
-# Activate it (Windows - Command Prompt)
+```bash
 venv\Scripts\activate.bat
+```
 
-# To deactivate
+```bash
 deactivate
 ```
 
@@ -39,23 +40,34 @@ deactivate
 pip install -r requirements.txt
 ```
 
-### 3. Set Up Environment Variables
+### 🛠 3. Set Up Environment Variables
 
 # Create a .env file in the project root with your DB credentials
+
+```bash
+DB_HOST=
+DB_PORT=
+DB_NAME=
+DB_USER=
+DB_PASSWORD=
+DB_DRIVER=
+```
 
 ### 🗃 4. Alembic Setup & Database Migrations
 
 ```bash
-# Initialize Alembic
 alembic init alembic
+```
 
-# Create a new migration file
+```bash
 alembic revision -m "initial migration"
+```
 
-# Apply the migration to the database
+```bash
 alembic upgrade head
+```
 
-# Rollback to base (optional)
+```bash
 alembic downgrade base
 ```
 
